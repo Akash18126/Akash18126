@@ -1,35 +1,122 @@
-<h1 align="center">Hi 👋, I'm Akash</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# 👋 Hi, I'm Akash
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akash18126&label=Profile%20views&color=0e75b6&style=flat" alt="akash18126" /> </p>
+<h3 align="center">Aspiring Full-Stack Developer | MERN Stack Learner | DSA Enthusiast</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=akash18126" alt="akash18126" /></a> </p>
-
-- 🔭 I’m currently working on **Weather-App**
-
-- 🌱 I’m currently learning **DSA**
-
-- 👨‍💻 All of my projects are available at [https://akash18126.github.io/My-Portfolio/](https://akash18126.github.io/My-Portfolio/)
-
-- 💬 Ask me about **Full Stack Dev**
-
-- 📫 How to reach me **akjha1423@gmail.com**
-
-- ⚡ Fun fact **I think i am going in wrong path**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/akash-jha-6982b13a8" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akash-jha-6982b13a8" height="30" width="40" /></a>
-<a href="https://instagram.com/thecodingjourne_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="thecodingjourne_" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/dsfknswgoe" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="dsfknswgoe" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/user_qpkjoocsoaw" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="user_qpkjoocsoaw" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=akash18126&label=Profile%20Views&color=8B5CF6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Open%20to-Learning-22C55E?style=for-the-badge" alt="Learning" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=akash18126&show_icons=true&locale=en&layout=compact" alt="akash18126" /></p>
+## 🚀 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=akash18126&show_icons=true&locale=en" alt="akash18126" /></p>
+- 🔭 Currently working on **Weather App**
+- 🌱 Currently learning **DSA with C++ and MERN Stack**
+- 💻 Interested in **Web Development, Problem Solving and Technology**
+- 🎯 Building projects and improving my development skills every day.
+- 🌐 Check out my [Portfolio](https://akash18126.github.io/My-Portfolio/)
+- 📫 Reach me at **akjha1423@gmail.com**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akash18126&" alt="akash18126" /></p>
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/akash-jha-6982b13a8">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/thecodingjourne_">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:akjha1423@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+---
+
+## 💻 Languages and Tools
+
+### Core Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,cpp,git,github" alt="Core Technologies" />
+</p>
+
+### Currently Exploring
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" alt="Currently Exploring" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=akash18126&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash18126&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fakash18126&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=8B5CF6" alt="Public Repositories" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=akash18126&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity & Commit Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akash18126&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. My Portfolio
+
+A personal portfolio website showcasing my skills, projects and contact information.
+
+- **Technologies:** HTML, CSS, JavaScript
+- **Live Demo:** [Visit Portfolio](https://akash18126.github.io/My-Portfolio/)
+- **Source Code:** [GitHub Repository](https://github.com/Akash18126/My-Portfolio)
+
+### 2. Calculator
+
+A calculator built using vanilla JavaScript with a custom calculation logic.
+
+- **Technologies:** HTML, CSS, JavaScript
+- **Source Code:** [GitHub Repository](https://github.com/Akash18126/Calculator)
+
+---
+
+## 🧠 Coding Profiles
+
+<p align="left">
+  <a href="https://leetcode.com/dsfknswgoe">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://auth.geeksforgeeks.org/user/user_qpkjoocsoaw">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>💡 "Consistency is the key to becoming a better developer."</b>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! ⭐
+</p>
