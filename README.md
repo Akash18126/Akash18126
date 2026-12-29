@@ -57,42 +57,6 @@ I'm interested in building web applications and continuously improving my develo
 
 ---
 
-## 🚀 Featured Projects
-
-### 1. TaskFlow
-
-A task management application with features like adding, editing, deleting, searching and filtering tasks.
-
-**Technologies:** HTML, CSS, JavaScript
-
-[View Repository](https://github.com/Akash18126/TaskFlow)
-
-### 2. Weather App
-
-A weather application that fetches real-time weather information using an API.
-
-**Technologies:** HTML, CSS, JavaScript, Node.js, Express.js
-
-[View Repository](https://github.com/Akash18126/Weather-App)
-
-### 3. Calculator
-
-A simple calculator built using JavaScript with a custom calculation logic.
-
-**Technologies:** HTML, CSS, JavaScript
-
-[View Repository](https://github.com/Akash18126/Calculator)
-
-### 4. Personal Portfolio
-
-My personal portfolio website showcasing my projects and development journey.
-
-**Technologies:** HTML, CSS, JavaScript
-
-[Live Demo](https://akash18126.github.io/My-Portfolio/)
-
----
-
 ## 🤝 Connect With Me
 
 \<p align="left"> \<a href="[https://linkedin.com/in/akash-jha-6982b13a8](https://linkedin.com/in/akash-jha-6982b13a8)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" /> \</a> \<a href="[https://instagram.com/thecodingjourne\_](https://instagram.com/thecodingjourne_)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" width="40" /> \</a> \<a href="[https://leetcode.com/dsfknswgoe](https://leetcode.com/dsfknswgoe)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=leetcode](https://skillicons.dev/icons?i=leetcode)" width="40" /> \</a> \</p>
