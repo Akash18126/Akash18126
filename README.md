@@ -18,15 +18,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" />
 </p>
 
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| [My Portfolio](https://akash18126.github.io/My-Portfolio/) | Personal portfolio website |
-| [TaskFlow](https://github.com/Akash18126/TaskFlow) | Task management app |
-| [Weather App](https://github.com/Akash18126/Weather-App) | Weather application |
-| [Calculator](https://github.com/Akash18126/Calculator) | Calculator website |
-
 ## 📊 GitHub Stats
 
 <p align="center">
