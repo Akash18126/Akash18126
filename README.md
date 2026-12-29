@@ -1,122 +1,102 @@
-# 👋 Hi, I'm Akash
+# Hi 👋, I'm Akash
 
-<h3 align="center">Aspiring Full-Stack Developer | MERN Stack Learner | DSA Enthusiast</h3>
+### A passionate Full-Stack Developer from India 🇮🇳
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=akash18126&label=Profile%20Views&color=8B5CF6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Open%20to-Learning-22C55E?style=for-the-badge" alt="Learning" />
-</p>
+I'm interested in building web applications and continuously improving my development skills through practical projects.
 
----
-
-## 🚀 About Me
-
-- 🔭 Currently working on **Weather App**
-- 🌱 Currently learning **DSA with C++ and MERN Stack**
-- 💻 Interested in **Web Development, Problem Solving and Technology**
-- 🎯 Building projects and improving my development skills every day.
-- 🌐 Check out my [Portfolio](https://akash18126.github.io/My-Portfolio/)
-- 📫 Reach me at **akjha1423@gmail.com**
+- 🔭 Currently working on **Responsive Dashboard**
+- 🌱 Currently learning **Bootstrap**
+- 👯 Looking to collaborate on **MERN Stack Projects**
+- 🤝 Improving my problem-solving skills with **DSA**
+- 👨‍💻 Check out my projects: [My Portfolio](https://akash18126.github.io/My-Portfolio/)
+- 💬 Ask me about **Web Development**
+- 📫 Reach me at [**akjha1423@gmail.com**](mailto\:akjha1423@gmail.com)
+- ⚡ Fun fact: My code works and I have no idea why!
 
 ---
 
-## 🌐 Connect With Me
+## 🛠️ Languages and Technologies
 
-<p align="left">
-  <a href="https://linkedin.com/in/akash-jha-6982b13a8">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/thecodingjourne_">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:akjha1423@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+### Frontend & Backend
 
----
+- [x] HTML
+- [x] CSS
+- [x] JavaScript
+- [ ] Bootstrap
+- [ ] React.js
+- [ ] Node.js
+- [ ] Express.js
+- [ ] MongoDB
 
-## 💻 Languages and Tools
+### Other Tools & Technologies
 
-### Core Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,cpp,git,github" alt="Core Technologies" />
-</p>
-
-### Currently Exploring
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" alt="Currently Exploring" />
-</p>
+- [ ] Git & GitHub
+- [ ] SQL
+- [ ] TypeScript
 
 ---
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=akash18126&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash18126&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fakash18126&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=8B5CF6" alt="Public Repositories" />
-</p>
-
----
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=akash18126&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=akash18126\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="180" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akash18126&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akash18126\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" />
+\</p>
 
 ## 🔥 Contribution Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=akash18126&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=akash18126&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=akash18126\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
----
+## 📈 Contribution Activity
 
-## 📈 Contribution Activity & Commit Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akash18126&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=akash18126&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=akash18126\&theme=tokyo-night\&hide_border=true)" width="100%" />
+\</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. My Portfolio
+### 1. TaskFlow
 
-A personal portfolio website showcasing my skills, projects and contact information.
+A task management application with features like adding, editing, deleting, searching and filtering tasks.
 
-- **Technologies:** HTML, CSS, JavaScript
-- **Live Demo:** [Visit Portfolio](https://akash18126.github.io/My-Portfolio/)
-- **Source Code:** [GitHub Repository](https://github.com/Akash18126/My-Portfolio)
+**Technologies:** HTML, CSS, JavaScript
 
-### 2. Calculator
+[View Repository](https://github.com/Akash18126/TaskFlow)
 
-A calculator built using vanilla JavaScript with a custom calculation logic.
+### 2. Weather App
 
-- **Technologies:** HTML, CSS, JavaScript
-- **Source Code:** [GitHub Repository](https://github.com/Akash18126/Calculator)
+A weather application that fetches real-time weather information using an API.
+
+**Technologies:** HTML, CSS, JavaScript, Node.js, Express.js
+
+[View Repository](https://github.com/Akash18126/Weather-App)
+
+### 3. Calculator
+
+A simple calculator built using JavaScript with a custom calculation logic.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[View Repository](https://github.com/Akash18126/Calculator)
+
+### 4. Personal Portfolio
+
+My personal portfolio website showcasing my projects and development journey.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[Live Demo](https://akash18126.github.io/My-Portfolio/)
 
 ---
 
-## 🧠 Coding Profiles
+## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://leetcode.com/dsfknswgoe">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-  <a href="https://auth.geeksforgeeks.org/user/user_qpkjoocsoaw">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
-  </a>
-</p>
+\<p align="left"> \<a href="[https://linkedin.com/in/akash-jha-6982b13a8](https://linkedin.com/in/akash-jha-6982b13a8)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" /> \</a> \<a href="[https://instagram.com/thecodingjourne\_](https://instagram.com/thecodingjourne_)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" width="40" /> \</a> \<a href="[https://leetcode.com/dsfknswgoe](https://leetcode.com/dsfknswgoe)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=leetcode](https://skillicons.dev/icons?i=leetcode)" width="40" /> \</a> \</p>
 
 ---
 
-<p align="center">
-  <b>💡 "Consistency is the key to becoming a better developer."</b>
-</p>
-
-<p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
+\<p align="center">   \<b>Thanks for visiting my profile! 😊\</b>   \<br>   \<i>Always learning, always building.\</i> \</p>
